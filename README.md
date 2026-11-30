@@ -1,17 +1,13 @@
-# Philip Uzoma Obiora 
 
-### Backend Engineer | Distributed Systems  | Go | Python 
+# Philip Uzoma Obiora
 
-I'm a Backend Software Engineer with 4 years of experience designing, building, and scaling production-grade software systems using Go and Python.
+### Backend Engineer | Distributed Systems | Go | Python
 
-My core interests and areas of focus include:
+Backend Software Engineer with 4 years of experience architecting and scaling production systems in **Go** and **Python**. I'm focused on distributed systems, cloud-native infrastructure, and enterprise AI solutions, with hands-on experience designing microservices, event-driven architectures, and high-performance backend services across diverse domains.
 
-- **Backend & Distributed Systems:** Designing scalable backend services, microservices, event-driven architectures, cloud native systems, and high-performance systems.
-- **Cloud & Infrastructure:** Building and deploying containerized applications, managing cloud infrastructure, and working with Kubernetes, Docker, and CI/CD pipelines across AWS, GCP, and Azure.
-- **Enterprise AI Systems:** Building AI-powered backend services and integrating LLMs and machine learning models into enterprise workflows and applications.
-- **SaaS Platforms:** Developing scalable backend architectures for multi-tenant applications and production platforms.
-
-I'm particularly interested in the engineering challenges behind reliable, scalable, and low-latency systems.
+- **Backend & Distributed Systems:** Scalable monoliths, high-throughput microservices, event-driven architectures, and fault-tolerant APIs.
+- **Cloud & Infrastructure:** Kubernetes, Docker, Linux servers, and CI/CD pipelines across AWS, GCP, Azure, and DigitalOcean.
+- **Production AI Systems:** Batched LLM pipelines, context optimization, machine learning, and AI-driven enterprise data workflows.
 
 
 ## OPEN-SOURCE CONTRIBUTIONS
