@@ -5,9 +5,11 @@
 
 Backend Software Engineer with 4 years of experience architecting and scaling production systems in **Go** and **Python**. I'm focused on distributed systems, cloud-native infrastructure, and enterprise AI solutions, with hands-on experience designing microservices, event-driven architectures, and high-performance backend services across diverse domains.
 
+<!--
 - **Backend & Distributed Systems:** Scalable monoliths, high-throughput microservices, event-driven architectures, and fault-tolerant APIs.
 - **Cloud & Infrastructure:** Kubernetes, Docker, Linux servers, and CI/CD pipelines across AWS, GCP, Azure, and DigitalOcean.
 - **Production AI Systems:** Batched LLM pipelines, context optimization, machine learning, and AI-driven enterprise data workflows.
+--->
 
 
 ## OPEN-SOURCE CONTRIBUTIONS
